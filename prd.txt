@@ -1,0 +1,65 @@
+Project Goal
+
+The main aim is to create an AI/ML-based algorithm that can tell whether a vehicle is moving on a highway or on a nearby service road, even when GPS data (GNSS) is weak or inaccurate.
+
+The Problem
+
+Vehicles send their location using GNSS (like GPS).
+
+Sometimes, the GPS signal is weak, missing, or inaccurate — for example, due to tall buildings, tunnels, or weather.
+
+Because highways and service roads run very close to each other, even a small GPS error can make it hard to tell which road the vehicle is actually on.
+
+This becomes a problem for systems that depend on accurate positioning, like GNSS-based toll collection (charging vehicles only on highways).
+
+The Solution Approach
+
+Collect vehicle position data (coarse GNSS coordinates).
+
+Plot the vehicle’s movement on a digital map.
+
+Use map-matching techniques — these are algorithms that adjust the raw GPS path so it “snaps” correctly to the nearest road on the map.
+
+Enhance accuracy using AI/ML models — the model learns from past data (like road layout, vehicle speed, direction, and GPS signal patterns) to better decide whether the vehicle is on the highway or the service road, even when GNSS data is imperfect.
+
+Why This Matters
+
+This algorithm helps:
+
+GNSS-based tolling systems to charge vehicles accurately.
+
+Traffic management systems to track vehicles more reliably.
+
+Navigation systems to reduce map errors.
+
+Outcome
+
+The final algorithm should be able to:
+
+Take rough GNSS data as input.
+
+Display the vehicle’s route on a map.
+
+Identify correctly whether it’s on the highway or service road.
+
+Use AI/ML to make this process more accurate and reliable.
+
+
+Then adding a simple frontend makes it much more impressive and user-friendly.
+
+You could:
+
+Build a small web interface using Streamlit.
+
+Allow users to upload GNSS data (CSV or JSON).
+
+Show on a map where the algorithm predicts the vehicle is — highway or service road.
+
+Display performance metrics or confidence levels.
+
+✅ Example:
+
+User uploads GNSS data → model runs backend → result shown as an interactive map (e.g., green path = highway, blue = service road).
+
+! Use XgBoost Ml algorithm.
+Perform data preprocessing.
